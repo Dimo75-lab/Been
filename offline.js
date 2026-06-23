@@ -1,0 +1,29 @@
+﻿{
+	"version": 1782217286,
+	"fileList": [
+		"data.js",
+		"c2runtime.js",
+		"jquery-3.4.1.min.js",
+		"offlineClient.js",
+		"images/пейзаж-sheet0.png",
+		"images/улей-sheet0.png",
+		"images/пчела-sheet0.png",
+		"images/пчела-sheet1.png",
+		"images/пчела-sheet2.png",
+		"images/рамка-sheet0.png",
+		"images/падение-sheet0.png",
+		"images/цветокКрасный-sheet0.png",
+		"images/пыльца-sheet0.png",
+		"images/вход-sheet0.png",
+		"images/цветокСиний-sheet0.png",
+		"images/соты-sheet0.png",
+		"images/ИГРАТЬ-sheet0.png",
+		"images/ПРАВИЛА-sheet0.png",
+		"icon-16.png",
+		"icon-32.png",
+		"icon-114.png",
+		"icon-128.png",
+		"icon-256.png",
+		"loading-logo.png"
+	]
+}
